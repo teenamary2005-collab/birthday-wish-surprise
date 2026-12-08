@@ -1,0 +1,3 @@
+Place your personal photographs (JPG, JPEG, PNG, or WebP) directly in this main project folder if you want to reference them in universeConfig.js (for example: '/memory-1.jpg' or '/our-favorite.jpg').
+
+Alternatively, you can upload all photographs directly inside the website using the "Customize Photos" button in the top-right corner — no code editing required!

@@ -1,0 +1,3 @@
+Optional: Place a romantic MP3 file directly in this main project folder (e.g., romantic-piano.mp3) and set `backgroundMusicUrl: '/romantic-piano.mp3'` inside `universeConfig.js`.
+
+If left as `null`, the website automatically plays its built-in romantic ambient Web Audio synthesizer.
